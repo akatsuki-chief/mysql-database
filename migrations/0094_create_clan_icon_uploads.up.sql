@@ -1,5 +1,5 @@
--- Icons that clan owners uploaded on the website. The latest one of a clan is its clans.icon, unless staff changed that
--- since.
+-- Who uploaded each clan icon on the website, and when. The image itself isn't kept here: each upload replaces the
+-- clan's file, and clans.icon links to the latest one, unless staff changed it since.
 CREATE TABLE clan_icon_uploads (
     id INT NOT NULL AUTO_INCREMENT,
     clan_id INT NOT NULL,
